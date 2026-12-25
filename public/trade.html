@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade | Ponspan</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="stylesheet" href="/style.css"><script type="module" src="/nav.js" blocking="render"></script></head>
+<body><header></header>
+<main class="term">
+  <aside class="list" id="list" aria-label="Pons pools">
+    <div class="tools"><input class="field" id="search" type="search" placeholder="Search name or address" aria-label="Search pools">
+      <div class="seg" id="versions"><button data-v="all" aria-pressed="true">All</button><button data-v="v3" aria-pressed="false">v3</button><button data-v="v2" aria-pressed="false">v2</button></div></div>
+    <div class="pools" id="pools"><p class="empty">Loading pools…</p></div>
+  </aside>
+  <section class="head" id="head"></section>
+  <section class="chart"><div class="frames" id="frames"></div><div id="chart"></div><div class="note" id="note"></div></section>
+  <section class="panel"><div class="tabs" role="tablist" id="tabs"></div><div class="scroll" id="panel" role="tabpanel"></div></section>
+  <form class="ticket" id="ticket" aria-label="Order ticket" novalidate></form>
+</main>
+<footer></footer>
+<script type="module" src="/trade.js"></script></body></html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ponspan: trade Pons tokens from your wallet</title>
+<meta name="description" content="Trade tokens launched on Pons from your own wallet on Robinhood Chain, priced by the pool itself.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="stylesheet" href="/style.css"><script type="module" src="/nav.js" blocking="render"></script></head>
+<body><header></header>
+<main>
+  <section class="hero"><canvas aria-hidden="true"></canvas>
+    <div class="wrap"><div class="copy">
+      <h1 class="powered">Powered by <span>Pons API</span></h1>
+      <p class="lede">Trade with terms for every Pons launch, from your own wallet on Robinhood Chain. The pool quotes every price, and your minimum is enforced on chain.</p>
+      <div class="actions"><a class="btn solid" href="/trade">Open terminal</a><a class="btn" href="/launch">Launch a token</a></div>
+      <div class="rows" id="rows" aria-live="polite"></div>
+    </div></div>
+  </section>
+  <section class="orders wrap"><h2>Three order types, <em>one ticket</em></h2>
+    <div class="grid"><div role="tablist" aria-label="Order types" id="types"></div><div class="demo" id="demo" role="tabpanel"></div></div>
+  </section>
+  <section class="path"><div class="wrap grid">
+    <div><h2>Where the <em>numbers come from</em></h2><p class="lede">Every quote is a call to the pool’s own contracts, so the Pons hook fee and creator tax are already in the price you see.</p></div>
+    <dl class="facts">
+      <div><dt>Live price</dt><dd>Read from each Uniswap v4 pool on Robinhood Chain</dd></div>
+      <div><dt>Quotes</dt><dd>The v4 Quoter, with the Pons hook applied</dd></div>
+      <div><dt>Fees</dt><dd>The launch record on the Pons hook</dd></div>
+      <div><dt>Candles and trades</dt><dd>GeckoTerminal’s Pons v3 and v2 indexes</dd></div>
+      <div><dt>New tokens and stock pairs</dt><dd>The official Pons Launch API</dd></div>
+      <div><dt>Stocks and perpetuals</dt><dd>Lighter’s public order books on Robinhood Chain</dd></div>
+    </dl>
+  </div></section>
+</main>
+<footer></footer>
+<script type="module" src="/landing.js"></script></body></html>

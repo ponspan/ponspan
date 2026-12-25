@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch | Ponspan</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="stylesheet" href="/style.css"><script type="module" src="/nav.js" blocking="render"></script></head>
+<body><header></header>
+<main class="wrap launch">
+  <div><h1>Launch a token <em>through Pons</em></h1>
+    <p class="lede">Your wallet creates the token in one transaction. Trading starts in the same block, and every creator fee goes to you.</p>
+    <form id="form" novalidate>
+      <div class="pair"><label><span>Name</span><input class="field" name="name" maxlength="32" autocomplete="off" required></label><label><span>Symbol</span><input class="field" name="symbol" maxlength="10" autocomplete="off" required></label></div>
+      <div><label><span>Logo link</span><input class="field" name="logo" type="url" inputmode="url" maxlength="512" placeholder="https://" autocomplete="off" required></label><p class="hint" id="logoHint" role="status">A direct https link to a square PNG, JPEG or WebP. It is stored on chain.</p></div>
+      <label><span>Description (optional)</span><textarea class="field" name="description" maxlength="1000" rows="3"></textarea></label>
+      <div class="pair"><label><span>Priced in</span><select class="field" name="pair"><option value="0x0000000000000000000000000000000000000000">ETH</option></select></label><label><span>Creator tax, %</span><input class="field" name="tax" inputmode="decimal" value="0" autocomplete="off"></label></div>
+      <label id="buyBox"><span>Opening buy, ETH (optional)</span><input class="field" name="buy" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+      <div class="pair"><label><span>Website (optional)</span><input class="field" name="website" autocomplete="off"></label><label><span>X handle (optional)</span><input class="field" name="twitter" autocomplete="off"></label></div>
+      <label class="check"><input type="checkbox" name="buyback"><span>Use part of the creator fees to buy the token back</span></label>
+      <div class="actions" style="margin-top:6px"><button class="btn solid" id="go">Connect wallet</button></div>
+      <p class="msg" id="msg" role="status"></p>
+    </form></div>
+  <aside class="side"><canvas id="coin" aria-label="Logo preview"></canvas><h2 id="ticker"></h2><dl class="facts" id="status"></dl></aside>
+</main><footer></footer>
+<script type="module" src="/launch.js"></script></body></html>
