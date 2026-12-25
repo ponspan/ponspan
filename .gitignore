@@ -1,0 +1,7 @@
+node_modules/
+.env*
+!.env.example
+.forge/
+keeper/data/
+dist/
+.vercel/

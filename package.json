@@ -1,0 +1,31 @@
+{
+  "name": "ponspan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test",
+    "keeper": "node keeper/index.js",
+    "keeper:setup": "node keeper/env.mjs",
+    "keeper:fly": "bash scripts/fly.sh",
+    "keeper:site": "bash scripts/connect-site.sh",
+    "test:contracts": "forge test",
+    "test:fork": "node keeper/e2e.mjs",
+    "test:perps": "node test-net/perps.mjs",
+    "test:swaps": "node keeper/swap-matrix.mjs",
+    "fork": "node keeper/fork.mjs",
+    "deploy:contract": "node scripts/deploy.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "lightweight-charts": "^5.4.0",
+    "viem": "^2.58.15"
+  }
+}
